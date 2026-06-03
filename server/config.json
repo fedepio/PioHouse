@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "username": "fede",
+      "password": "$2a$10$DuYI1UnKS3oogrJrUtFMweFAaj/jeYnv6hCiN/u9EZBjtXKpbkv3S",
+      "role": "admin"
+    },
+    {
+      "username": "admin",
+      "password": "$2a$10$huh/ncqGoi6wVIM/MePXaeZgdrKaydDt9/O5//s1OA59HqLxS2sCq",
+      "role": "admin"
+    },
+    {
+      "username": "tony",
+      "password": "$2a$10$WIrPccZsLcB5sIbBeCFqjO3zZbV5/MGS/U1cbsZxtigRKjVLlurZi",
+      "role": "admin"
+    }
+  ]
+}
